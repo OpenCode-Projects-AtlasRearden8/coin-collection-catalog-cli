@@ -1,0 +1,6 @@
+Problem: A collector who buys mixed lots at estate sales ends up with 40 coins in a shoebox and a half-finished spreadsheet, then cannot quickly answer which series are represented or what the total user-entered value is; for example, a 1916-D Mercury dime is buried between three generic Roosevelt dimes with no note about the purchase lot.
+Who: Hobbyist coin and currency collectors who buy mixed lots at estate sales, flea markets, and coin shows and currently track finds in spreadsheets or shoeboxes.
+Today: They retype rows into ad hoc spreadsheets, lose notes about where and when a coin was bought, and add values with a calculator, which is slow, error-prone, and hides duplicates or gaps in a series.
+Alternatives: Numista is a polished web catalog and community, but it is not a local-first offline CLI for a private collection with repeatable CSV/Markdown exports; CoinManage is a paid Windows desktop program that is not scriptable or local-first for Linux users; plain spreadsheet templates have no validation, series grouping, or consistent export.
+Why this wins: A small local-first Python CLI keeps one transparent JSON file, validates catalog fields, groups coins by series, totals the prices the collector enters, exports CSV or Markdown, and can optionally write plain descriptions through a local Ollama or any OpenAI-compatible endpoint.
+VERDICT: BUILD
